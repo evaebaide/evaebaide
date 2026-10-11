@@ -3,9 +3,9 @@
 
 # Eva Okhankhuele, D.Eng.
 
-Professional Technology & Applied Research Portfolio
+# Professional Technology & Applied Research Portfolio
 
-ServiceNow • Workflow Automation • Cybersecurity Analytics • AI/ML • GRC
+# ServiceNow • Workflow Automation • Cybersecurity Analytics • AI/ML • GRC
 
 </div>
 
