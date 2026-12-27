@@ -12,8 +12,7 @@
 </p>
 
 <p align="center">
-  <em>Bridging enterprise technology, process improvement, IT governance,
-  intelligent automation, cybersecurity and applied research.</em>
+  <em>Bridging enterprise technology, business process improvement, IT governance, intelligent workflow automation, cybersecurity, applied research and technology enablement.</em>
 </p>
 
 ---
