@@ -23,13 +23,13 @@
 |---|---|
 | **ITSM • CMDB • Flow Designer • Workflow Automation • Platform Governance** | **AI/ML • Fraud Detection • Security Analytics • Python • Data Visualization** |
 | ServiceNow administration, ITSM processes, CMDB configuration and health, workflow automation, and process improvement. | Cybersecurity analytics, artificial intelligence, machine learning, anomaly detection, fraud analytics, and data analysis. |
-| **ServiceNow Portfolio - Coming Soon** | **[Cybersecurity & Data Analytics Portfolio](https://github.com/evaebaide/cybersecurity-ai-ml-data-analytics-portfolio)** |
+| **ServiceNow Portfolio - [Healthcare IT Governance & CMDB Case Study](https://github.com/evaebaide/servicenow-healthcare-it-governance)** | **[Cybersecurity & Data Analytics Portfolio](https://github.com/evaebaide/cybersecurity-ai-ml-data-analytics-portfolio)** |
 
 | **IT Audit, Risk & GRC** | **Learning Design & Technology Enablement** |
 |---|---|
 | **NIST • FedRAMP • Controls • Risk • Audit Readiness** | **Technical Training • eLearning • Knowledge Management • Performance Support** |
 | Governance, risk, controls, compliance, audit evidence, risk assessment, and continuous monitoring. | Instructional design, technical training, eLearning, knowledge management, performance support, and technology adoption. |
-| **IT Audit / GRC Portfolio - Coming Soon** | **Learning Design Portfolio - Coming Soon** |
+| **IT Audit / GRC Portfolio - [Healthcare IT Governance & CMDB Case Study](https://github.com/evaebaide/servicenow-healthcare-it-governance)** | **Learning Design Portfolio - Coming Soon** |
 
 ---
 
