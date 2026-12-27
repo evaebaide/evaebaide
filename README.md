@@ -6,11 +6,10 @@
 ## Professional Technology & Applied Research Portfolio
 
 ## ServiceNow | IT Governance | Business Process Consulting | Agentic AI | Cybersecurity Analytics | GRC
-Bridging enterprise technology, process improvement, IT governance, intelligent automation, cybersecurity and applied research.
 
 </div>
 
-Technology professional working at the intersection of **cybersecurity, enterprise workflow automation, data analytics, governance, process improvement, and technology-enabled learning**.
+Technology professional  **cybersecurity, enterprise workflow automation, data analytics, governance, process improvement, and technology-enabled learning**.
 
 **Workflow Automation • Risk & Compliance • Governance • Analytics • Technology Enablement**
 
