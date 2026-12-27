@@ -3,15 +3,18 @@
 
 # Eva Okhankhuele, D.Eng.
 
-## Professional Technology & Applied Research Portfolio
+<h1 align="center">Professional Technology & Applied Research Portfolio</h1>
 
-## ServiceNow | IT Governance | Business Process Consulting | Agentic AI | Cybersecurity Analytics | GRC
+<p align="center">
+  <strong>ServiceNow • IT Governance • Business Process Consulting</strong>
+  <br>
+  <strong>Agentic AI • Cybersecurity Analytics • GRC</strong>
+</p>
 
-</div>
-
-Technology professional  **cybersecurity, enterprise workflow automation, data analytics, governance, process improvement, and technology-enabled learning**.
-
-**Workflow Automation • Risk & Compliance • Governance • Analytics • Technology Enablement**
+<p align="center">
+  <em>Bridging enterprise technology, process improvement, IT governance,
+  intelligent automation, cybersecurity and applied research.</em>
+</p>
 
 ---
 
