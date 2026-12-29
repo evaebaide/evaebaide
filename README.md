@@ -19,19 +19,17 @@
 
 ## Professional Portfolio
 
-| **ServiceNow & Workflow Automation** | **Cybersecurity, AI/ML & Data Analytics** |
+| ServiceNow & Workflow Automation | Cybersecurity, AI/ML & Data Analytics |
 |---|---|
 | **ITSM • CMDB • Flow Designer • Workflow Automation • Platform Governance** | **AI/ML • Fraud Detection • Security Analytics • Python • Data Visualization** |
 | ServiceNow administration, ITSM processes, CMDB configuration and health, workflow automation, and process improvement. | Cybersecurity analytics, artificial intelligence, machine learning, anomaly detection, fraud analytics, and data analysis. |
-| **[Healthcare IT Governance & CMDB Case Study](https://github.com/evaebaide/servicenow-healthcare-it-governance) <br>CMDB configuration, remediation, data quality assessment,
-and interactive Platform Analytics dashboards. <br><em>In Development</em>** | **[Cybersecurity & Data Analytics Portfolio](https://github.com/evaebaide/cybersecurity-ai-ml-data-analytics-portfolio) <br><em>Research</em>** |
+| **[Healthcare IT Governance & CMDB Case Study](https://github.com/evaebaide/servicenow-healthcare-it-governance)** <br> CMDB configuration, remediation, data quality assessment, and interactive Platform Analytics dashboards. <br> *Active portfolio* | **[Cybersecurity & Data Analytics Portfolio](https://github.com/evaebaide/cybersecurity-ai-ml-data-analytics-portfolio)** <br> *Research portfolio* |
 
-| **IT Audit, Risk & GRC** | **Learning Design & Technology Enablement** |
+| IT Audit, Risk & GRC | Learning Design & Technology Enablement |
 |---|---|
 | **NIST • FedRAMP • Controls • Risk • Audit Readiness** | **Technical Training • eLearning • Knowledge Management • Performance Support** |
 | Governance, risk, controls, compliance, audit evidence, risk assessment, and continuous monitoring. | Instructional design, technical training, eLearning, knowledge management, performance support, and technology adoption. |
-| **[Healthcare IT Governance & CMDB Case Study](https://github.com/evaebaide/servicenow-healthcare-it-governance) <br>Governance policy, CI accountability, control deficiencies,
-remediation tracking, and functional validation. <br><em>In Development</em>** | **Learning Design Portfolio - Coming Soon** |
+| **[Healthcare IT Governance & CMDB Case Study](https://github.com/evaebaide/servicenow-healthcare-it-governance)** <br> Governance policy, CI accountability, deficiency identification, remediation tracking, and functional validation. <br> *Active portfolio* | **Learning Design Portfolio** <br> *Coming soon* |
 
 ---
 
